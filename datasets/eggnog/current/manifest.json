@@ -1,17 +1,17 @@
 {
   "dataset": "eggnog",
-  "version": "eggNOG7-2026-11-01",
-  "released_at": "2026-11-01T05:50:14Z",
+  "version": "eggNOG7-2026-12-01",
+  "released_at": "2026-12-01T15:52:17Z",
   "source": "eggNOG 7",
   "source_url": "https://eggnogdb.org/public/eggnog7/e7.og_info_kegg_go.tsv.gz",
   "schema_version": "1.0.0",
-  "record_count": 3870094,
+  "record_count": 3888946,
   "artifact_files": [
     {
       "name": "eggnog_kegg_gson.rds",
       "url": "https://yulab-smu.github.io/MicrobiomeProfiler/datasets/eggnog/current/eggnog_kegg_gson.rds",
-      "sha256": "ae0ada7145a4648abc95251a3519045b0e687f3471ce7065ca663ad0b5857589",
-      "size_bytes": 5727485,
+      "sha256": "c252a98a6a25ca482c36d0bfe403e4d0a416dc780fd0c7ae18f62dbbdc145548",
+      "size_bytes": 5738007,
       "object_type": "gson"
     }
   ]

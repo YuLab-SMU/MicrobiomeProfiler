@@ -1,7 +1,7 @@
 {
   "dataset": "bugsigdb",
-  "version": "2026-11-01",
-  "released_at": "2026-11-01T05:43:51Z",
+  "version": "2026-12-01",
+  "released_at": "2026-12-01T15:43:54Z",
   "source": "BugSigDB",
   "source_url": "https://bugsigdb.org/",
   "schema_version": "1.0.0",
@@ -10,7 +10,7 @@
     {
       "name": "bugsigdb_signatures.rds",
       "url": "https://yulab-smu.github.io/MicrobiomeProfiler/datasets/bugsigdb/current/bugsigdb_signatures.rds",
-      "sha256": "dfbb062464702b19ea30a411078f22d7b65dc15e88904442873fffcbb42560ed",
+      "sha256": "ec7567c6b46fcaa5022540fc8a6b0c95b8d4a1a75eb25d4417f1a69c40bda6e2",
       "size_bytes": 366130,
       "object_type": "term2gene_bundle"
     }

@@ -1,7 +1,7 @@
 {
   "dataset": "disbiome",
-  "version": "2026-11-01",
-  "released_at": "2026-11-01T05:50:21Z",
+  "version": "2026-12-01",
+  "released_at": "2026-12-01T15:52:25Z",
   "source": "Disbiome",
   "source_url": "https://disbiome.ugent.be/export",
   "schema_version": "1.0.0",
@@ -10,7 +10,7 @@
     {
       "name": "disbiome_gson.rds",
       "url": "https://yulab-smu.github.io/MicrobiomeProfiler/datasets/disbiome/current/disbiome_gson.rds",
-      "sha256": "d341d581eb7a18ad9da7df6b6b8d9103ad78fc02a4dd1acb865fd9149ee38bf5",
+      "sha256": "2ed13b982e1b365f8b3815d562960304aad17503650a087f74559d19b980a80d",
       "size_bytes": 26862,
       "object_type": "gson"
     }
